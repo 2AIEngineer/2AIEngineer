@@ -96,7 +96,7 @@ consulting environment.
 - Automated **fraud detection** on Azure Synapse (XGBoost, MLflow) and **medical image segmentation** with MONAI + Transformers on Azure ML
 - Real-time **industrial IoT anomaly detection** with TensorRT edge inference, plus demand forecasting (LSTM, Transformers, Azure Databricks)
 
-### Computer Vision Engineer — Marwa, Morocco · *Feb 2026 – May 2026*
+### Computer Vision Engineer — Marwa, Morocco · *Feb 2026 – May 2026* · *part-time projects*
 Production computer vision system for automated operator activity counting in textile manufacturing.
 
 - **Nitra Count Logic** — dual-pipeline inference (fused YOLO + classifier, and ROI-only) counting garment evacuation events in real-time video
@@ -124,15 +124,6 @@ Sole developer for two production SaaS platforms for a real estate client.
 | --- | --- | --- |
 | Engineering Degree — Data Science, AI & Software Engineering | ENSAM Meknès, Morocco | 2020 – 2023 |
 | DEUST — Mathematics, Physics & Computer Science | FST Mohammedia, Morocco | 2018 – 2020 |
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=2AIEngineer&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2AIEngineer&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
-</p>
 
 ---
 
